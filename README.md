@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:ff1e1e&height=160&section=header&text=MOUAD%20BOUMAHDI&fontSize=45&fontColor=ffffff&fontAlignY=40" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,100:ff1e1e&height=200&text=MOUAD%20BOUMAHDI&fontSize=50&fontColor=ffffff&stroke=ff1e1e&strokeWidth=2&animation=twinkling" alt="header"/>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 🌍 From Safi, Morocco<br/>
 📚 Currently studying Full Stack Development at **YouCode (UM6P)**.<br/>
 💡 Passionate about web, mobile and AI.<br/>
-🚀 Building real projects with Laravel, React and Flutter.<br/>
+🚀 Building real projects and leveling up every day.<br/>
 ✨ Always curious · Always building · Always improving
 
 ### Inventory
