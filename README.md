@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://YOUR-PORTFOLIO-LINK.com"><img src="https://img.shields.io/badge/Portfolio-ff1e1e?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="mailto:mouadboumahdicode@gmail.com"><img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff1e1e"/></a>
   <a href="https://linkedin.com/in/mouad-boumahdi"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff1e1e"/></a>
 </p>
@@ -16,11 +17,6 @@ Full Stack & AI developer from Safi, Morocco 🇲🇦 · Training at **YouCode (
 
 ### 🎒 Inventory
 <img src="https://skillicons.dev/icons?i=js,react,tailwind,flutter,php,laravel,nodejs,python,mysql,postgres,mongodb,firebase,docker,git,linux&theme=dark"/>
-
-### 🗺️ Quests
-- 🔥 **[Airguard](https://github.com/MouadBoumahdi/airguard)**: real-time gas emission monitoring for OCP (Laravel, React)
-- 🧠 **[Mental Health Monitor](https://github.com/MouadBoumahdi/student-mental-health-monitor)**: ML prediction app (Python, Streamlit, Airflow)
-- 🏥 **[Medicare](https://github.com/MouadBoumahdi/medicare)**: medical appointment platform (Laravel)
 
 ### 🐍 Boss Fight
 <img src="https://raw.githubusercontent.com/MouadBoumahdi/MouadBoumahdi/output/github-contribution-grid-snake-dark.svg"/>
