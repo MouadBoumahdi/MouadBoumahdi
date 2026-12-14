@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,100:ff1e1e&height=200&text=MOUAD%20BOUMAHDI&fontSize=50&fontColor=ffffff&stroke=ff1e1e&strokeWidth=2&animation=twinkling" alt="header"/>
+  <img src="./header.svg" width="100%" alt="Mouad Boumahdi"/>
 </p>
 
 <p align="center">
