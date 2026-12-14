@@ -12,11 +12,13 @@
   <a href="https://linkedin.com/in/mouad-boumahdi"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff1e1e"/></a>
 </p>
 
-### Player
-- Full Stack & AI developer from Safi, Morocco
-- Training at **YouCode (UM6P)**
-- Ex-intern at **OCP Group**
-- Looking for a job or internship
+### Hi, I'm Mouad Boumahdi
+
+🌍 From Safi, Morocco<br/>
+📚 Currently studying Full Stack Development at **YouCode (UM6P)**.<br/>
+💡 Passionate about web, mobile and AI.<br/>
+🚀 Building real projects with Laravel, React and Flutter.<br/>
+✨ Always curious · Always building · Always improving
 
 ### Inventory
 <img src="https://skillicons.dev/icons?i=js,react,tailwind,flutter,php,laravel,nodejs,python,mysql,postgres,mongodb,firebase,docker,git,linux&theme=dark"/>
