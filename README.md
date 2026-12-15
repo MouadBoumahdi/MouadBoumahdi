@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=900&color=FF1E1E&center=true&vCenter=true&width=600&lines=FULL+STACK+%26+AI+DEV;QUESTS+COMPLETED%3A+46%2B;STATUS%3A+OPEN+TO+WORK" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=900&color=FF1E1E&center=true&vCenter=true&width=600&lines=FULL+STACK+%26+AI+DEV;STATUS%3A+OPEN+TO+WORK" alt="typing"/>
 </p>
 
 <p align="center">
